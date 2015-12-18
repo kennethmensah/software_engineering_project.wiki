@@ -32,3 +32,18 @@ This functionality enables a supervisor to assign a task to a nurse into his/her
 This functionality enables an authenticated user to login
 
 ![Login User](http://cs.ashesi.edu.gh/~csashesi/class2016/kenneth-mensah/software%20engineering/sequence%20diagrams/login_SE.png)
+
+
+## Confirm Task
+
+This functionality enables an supervisor to confirm a task performed by a nurse
+
+![CONFIRM TASK](http://cs.ashesi.edu.gh/~csashesi/class2016/kenneth-mensah/software%20engineering/sequence%20diagrams/confirm%20task.png)
+
+
+## Generate report for nurses in clinic
+
+This functionality enables an supervisor to generate a report for a nurse in his/her clinic
+
+![Generate Report](http://cs.ashesi.edu.gh/~csashesi/class2016/kenneth-mensah/software%20engineering/sequence%20diagrams/generate%20report%20for%20nurses%20in%20a%20clinic.png)
+
